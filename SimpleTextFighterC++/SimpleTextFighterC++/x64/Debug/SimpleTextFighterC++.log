@@ -1,0 +1,3 @@
+﻿  SimpleTextFighterC++.cpp
+C:\Users\USER\Desktop\SimpleTextFighterC++\SimpleTextFighterC++\SimpleTextFighterC++\SimpleTextFighterC++.cpp(106,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  SimpleTextFighterC++.vcxproj -> C:\Users\USER\Desktop\SimpleTextFighterC++\SimpleTextFighterC++\x64\Debug\SimpleTextFighterC++.exe
